@@ -1,0 +1,6 @@
+{
+  "name": "drinkit",
+  "description": "Ultra-fast, compliance-safe alcohol delivery platform with AI recommendations, real-time driver tracking, and instant age-verification.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
